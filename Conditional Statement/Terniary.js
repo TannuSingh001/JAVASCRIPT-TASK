@@ -92,3 +92,40 @@
 // }
 
 // console.log("Sum =", sum);
+// let i = 0;
+// while (i<8){
+//     console.log(i);
+//     i++;
+// }
+// let i=5;
+// do{
+//     console.log("The value of i is: " + i);
+//     i++;
+// }
+// while 
+// (i<=15)
+
+// function sum (a,b){
+//     return a+b;
+// }
+// let c = sum(5, 10);
+// console.log(c)
+// function checkevenodd(num){
+//     return num % 2 === 0 ? "Even" : "Odd";
+    
+// }
+// console.log(checkevenodd(3));
+// checkevenodd();
+// function reverseNumber(num) {
+//     let reverse = 0;
+
+//     while (num > 0) {
+//         let digit = num % 10;
+//         reverse = reverse * 10 + digit;
+//         num = Math.floor(num / 10);
+//     }
+
+//     return reverse;
+// }
+
+// console.log(reverseNumber(1234));
