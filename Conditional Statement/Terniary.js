@@ -46,3 +46,49 @@
 
 // console.log("Delivery Charge: ₹" + delivery);
 // console.log("Final Amount: ₹" + (amount + delivery));
+// let marks = {
+// tannu: 78,
+// rehman: 85,
+// krish:92,
+
+// }
+// for (a in marks) {
+//     console.log ("marks of"+ a + " is " + marks[a]);
+// }
+// let  employees ={
+// name :"tannu",
+// age: 20,
+// salary:2000,
+// }
+// for ( b  in employees){
+//     console.log("the salary of "+ b + " is " + employees[b]);
+// }
+//  let mobile ={
+//     brand: "samsung",
+//     model: "galaxy s21",
+//     price: 70000,
+//     color: "black",
+//  }
+//  for (c in mobile){
+//     console.log (mobile[c]);
+//  }
+// let students =
+// [
+// "krish",
+// "tannu",
+// "rehmna",
+// "anurag",
+
+// ]
+// for (d of students){
+//     console.log(d);
+// }
+// let numbers = [10, 20, 30, 40, 50];
+
+// let sum = 0;
+
+// for (let num of numbers) {
+//     sum = sum + num;
+// }
+
+// console.log("Sum =", sum);
