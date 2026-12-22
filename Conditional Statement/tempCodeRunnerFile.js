@@ -1,1 +1,154 @@
-function reverseNumber(num) {
+// let products = [
+//     { name: "Laptop", price: 50000, quantity: 1 },
+//     { name: "Mouse", price: 500, quantity: 2 },
+//     { name: "Keyboard", price: 1500, quantity: 1 },
+//     { name: "Monitor", price: 12000, quantity: 1 },
+//     { name: "Headphones", price: 2000, quantity: 2 }
+// ];
+
+// let total = 0;
+// let discount = 0;
+
+// console.log("===== SHOPPING CART =====");
+
+// for (let product of products) {
+
+//     let itemTotal = product.price * product.quantity;
+
+//     console.log("Product:", product.name);
+//     console.log("Price:", product.price);
+//     console.log("Quantity:", product.quantity);
+//     console.log("Item Total:", itemTotal);
+
+//     total += itemTotal;
+
+//     if (itemTotal >= 10000) {
+//         console.log("Premium Product");
+//     } else {
+//         console.log("Regular Product");
+//     }
+
+//     console.log("-------------------");
+// }
+
+// if (total >= 50000) {
+//     discount = total * 0.10;
+// } else if (total >= 20000) {
+//     discount = total * 0.05;
+// }
+
+// let finalAmount = total - discount;
+
+// console.log("Subtotal:", total);
+// console.log("Discount:", discount);
+// console.log("Final Amount:", finalAmount);
+// let students = [
+//     { name: "Aman", marks: 85 },
+//     { name: "Anurag", marks: 45 },
+//     { name: "Tannu", marks: 92 },
+//     { name: "Rahul", marks: 32 },
+//     { name: "Krish", marks: 76 }
+// ];
+
+// let total = 0;
+// let passed = 0;
+// let failed = 0;
+// let topper = students[0];
+
+// console.log("===== STUDENT REPORT =====");
+
+// for (let student of students) {
+
+//     console.log("Name:", student.name);
+//     console.log("Marks:", student.marks);
+
+//     if (student.marks >= 40) {
+//         console.log("Status: Pass");
+//         passed++;
+//     } else {
+//         console.log("Status: Fail");
+//         failed++;
+//     }
+
+//     if (student.marks > topper.marks) {
+//         topper = student;
+//     }
+
+//     if (student.marks >= 80) {
+//         console.log("Grade: A");
+//     } else if (student.marks >= 60) {
+//         console.log("Grade: B");
+//     } else if (student.marks >= 40) {
+//         console.log("Grade: C");
+//     } else {
+//         console.log("Grade: F");
+//     }
+
+//     total += student.marks;
+
+//     console.log("-------------------");
+// }
+
+// console.log("Total Marks:", total);
+// console.log("Average:", total / students.length);
+// console.log("Passed:", passed);
+// console.log("Failed:", failed);
+// console.log("Topper:", topper.name);
+// console.log("Highest Marks:", topper.marks);
+// let employees = [
+//     { name: "Aman", salary: 25000 },
+//     { name: "Rahul", salary: 35000 },
+//     { name: "Tannu", salary: 50000 },
+//     { name: "Krish", salary: 18000 },
+//     { name: "Anurag", salary: 40000 }
+// ];
+
+// let totalSalary = 0;
+// let highestSalary = employees[0];
+// let lowestSalary = employees[0];
+// let count = 0;
+
+// console.log("===== EMPLOYEE REPORT =====");
+
+// for (let employee of employees) {
+
+//     console.log("Employee:", employee.name);
+//     console.log("Salary:", employee.salary);
+
+//     if (employee.salary >= 30000) {
+//         console.log("Category: High Salary");
+//         count++;
+//     } else {
+//         console.log("Category: Normal Salary");
+//     }
+
+//     if (employee.salary > highestSalary.salary) {
+//         highestSalary = employee;
+//     }
+
+//     if (employee.salary < lowestSalary.salary) {
+//         lowestSalary = employee;
+//     }
+
+//     let bonus = 0;
+
+//     if (employee.salary >= 40000) {
+//         bonus = employee.salary * 0.10;
+//     } else {
+//         bonus = employee.salary * 0.05;
+//     }
+
+//     console.log("Bonus:", bonus);
+//     console.log("Total Salary:", employee.salary + bonus);
+
+//     totalSalary += employee.salary;
+
+//     console.log("-------------------");
+// }
+
+// console.log("Total Employees:", employees.length);
+// console.log("Total Salary:", totalSalary);
+// console.log("Average Salary:", totalSalary / employees.length);
+// console.log("High Salary Employees:", count);
+// console.log("Highest Paid:", highestSalary.name);
+// console.log("Lowest Paid:", lowestSalary.name);

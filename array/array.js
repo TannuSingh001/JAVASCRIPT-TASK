@@ -85,12 +85,66 @@
 //     console.log(array);
 //     }
 // }
-let numbers = [10, 30, 40, 15, 50, 20];
-let greater = 25[0]
-for (let greater of numbers){
-    if(greater>25){
+// let numbers = [10, 30, 40, 15, 50, 20];
+// let greater = 25[0]
+// for (let greater of numbers){
+//     if(greater>25){
      
-        console.log(greater)
-    }
+//         console.log(greater)
+//     }
 
-}
+// }
+// let students = [
+//     { name: "Aman", marks: 85 },
+//     { name: "Anurag", marks: 45 },
+//     { name: "Tannu", marks: 92 },
+//     { name: "Rahul", marks: 32 },
+//     { name: "Krish", marks: 76 }
+// ];
+
+// let total = 0;
+// let count = 0;
+// let highest = students[0].marks;
+// let lowest = students[0].marks;
+
+// console.log("===== STUDENT REPORT =====");
+
+// for (let student of students) {
+
+//     console.log("Name:", student.name);
+//     console.log("Marks:", student.marks);
+
+//     // Pass or Fail
+//     if (student.marks >= 40) {
+//         console.log("Status: Pass");
+//     } else {
+//         console.log("Status: Fail");
+//     }
+
+//     // Calculate total marks
+//     total = total + student.marks;
+
+//     // Count passed students
+//     if (student.marks >= 40) {
+//         count++;
+//     }
+
+//     // Find highest marks
+//     if (student.marks > highest) {
+//         highest = student.marks;
+//     }
+
+//     // Find lowest marks
+//     if (student.marks < lowest) {
+//         lowest = student.marks;
+//     }
+
+//     console.log("-------------------");
+// }
+
+// console.log("Total Marks:", total);
+// console.log("Passed Students:", count);
+// console.log("Failed Students:", students.length - count);
+// console.log("Highest Marks:", highest);
+// console.log("Lowest Marks:", lowest);
+// console.log("Average Marks:", total / students.length);
