@@ -152,3 +152,144 @@
 // console.log("High Salary Employees:", count);
 // console.log("Highest Paid:", highestSalary.name);
 // console.log("Lowest Paid:", lowestSalary.name);
+// let students = [
+//     { name: "Aman", marks: [80, 75, 90] },
+//     { name: "Tannu", marks: [95, 88, 92] },
+//     { name: "Rahul", marks: [30, 45, 50] },
+//     { name: "Krish", marks: [65, 70, 60] }
+// ];
+
+// for (let student of students) {
+
+//     let total = 0;
+
+//     for (let mark of student.marks) {
+//         total += mark;
+//     }
+
+//     let average = total / student.marks.length;
+
+//     console.log("Student:", student.name);
+//     console.log("Total:", total);
+//     console.log("Average:", average);
+
+//     if (average >= 80) {
+//         console.log("Grade: A");
+//     } else if (average >= 60) {
+//         console.log("Grade: B");
+//     } else if (average >= 40) {
+//         console.log("Grade: C");
+//     } else {
+//         console.log("Grade: Fail");
+//     }
+
+//     console.log("----------------");
+// }
+// let products = [
+//     { name: "Laptop", stock: 10, price: 50000 },
+//     { name: "Mouse", stock: 0, price: 500 },
+//     { name: "Keyboard", stock: 5, price: 1500 },
+//     { name: "Monitor", stock: 2, price: 12000 },
+//     { name: "Headphones", stock: 0, price: 2000 }
+// ];
+
+// let available = 0;
+// let outOfStock = 0;
+// let totalValue = 0;
+
+// for (let product of products) {
+
+//     console.log("Product:", product.name);
+
+//     if (product.stock > 0) {
+//         console.log("Status: Available");
+//         available++;
+//     } else {
+//         console.log("Status: Out of Stock");
+//         outOfStock++;
+//     }
+
+//     totalValue += product.stock * product.price;
+
+//     console.log("----------------");
+// }
+
+// console.log("Available Products:", available);
+// console.log("Out of Stock:", outOfStock);
+// console.log("Total Inventory Value:", totalValue);
+// let products = [
+//     "Laptop",
+//     "Mobile",
+//     "Keyboard",
+//     "Mouse",
+//     "Monitor",
+//     "Headphones"
+// ];
+
+// let searchProduct = "Mouse";
+// let found = false;
+
+// for (let product of products) {
+
+//     if (product === searchProduct) {
+//         console.log("Product Found:", product);
+//         found = true;
+//         break;
+//     }
+// }
+
+// if (found === false) {
+//     console.log("Product Not Found");
+// }
+// let employees = [
+//     { name: "Aman", attendance: "Present" },
+//     { name: "Rahul", attendance: "Absent" },
+//     { name: "Tannu", attendance: "Present" },
+//     { name: "Krish", attendance: "Present" },
+//     { name: "Anurag", attendance: "Absent" }
+// ];
+
+// let present = 0;
+// let absent = 0;
+
+// for (let employee of employees) {
+
+//     console.log("Employee:", employee.name);
+
+//     if (employee.attendance === "Present") {
+//         console.log("Attendance: Present");
+//         present++;
+//     } else {
+//         console.log("Attendance: Absent");
+//         absent++;
+//     }
+// }
+
+// console.log("Total Employees:", employees.length);
+// console.log("Present:", present);
+// console.log("Absent:", absent);
+// console.log("Attendance Percentage:", (present / employees.length) * 100);
+// let products = [
+//     "Laptop",
+//     "Mobile",
+//     "Keyboard",
+//     "Mouse",
+//     "Monitor",
+//     "Headphones"
+// ];
+
+// let searchProduct = "Mouse";
+// let found = false;
+
+// for (let product of products) {
+
+//     if (product === searchProduct) {
+//         console.log("Product Found:", product);
+//         found = true;
+//         break;
+//     }
+// }
+
+// if (found === false) {
+//     console.log("Product Not Found");
+// }
