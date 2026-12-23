@@ -148,3 +148,159 @@
 // console.log("Highest Marks:", highest);
 // console.log("Lowest Marks:", lowest);
 // console.log("Average Marks:", total / students.length);
+// let num1 = 50;
+// let num2 = 10;
+// let operator = "*";
+
+// switch (operator) {
+
+//     case "+":
+//         console.log("Addition:", num1 + num2);
+//         break;
+
+//     case "-":
+//         console.log("Subtraction:", num1 - num2);
+//         break;
+
+//     case "*":
+//         console.log("Multiplication:", num1 * num2);
+//         break;
+
+//     case "/":
+//         if (num2 !== 0) {
+//             console.log("Division:", num1 / num2);
+//         } else {
+//             console.log("Cannot divide by zero");
+//         }
+//         break;
+
+//     default:
+//         console.log("Invalid Operator");
+// }
+// let marks = 85;
+// let grade;
+
+// if (marks >= 90) {
+//     grade = 1;
+// } else if (marks >= 80) {
+//     grade = 2;
+// } else if (marks >= 70) {
+//     grade = 3;
+// } else if (marks >= 60) {
+//     grade = 4;
+// } else if (marks >= 40) {
+//     grade = 5;
+// } else {
+//     grade = 6;
+// }
+
+// switch (grade) {
+
+//     case 1:
+//         console.log("Grade A+");
+//         break;
+
+//     case 2:
+//         console.log("Grade A");
+//         break;
+
+//     case 3:
+//         console.log("Grade B");
+//         break;
+
+//     case 4:
+//         console.log("Grade C");
+//         break;
+
+//     case 5:
+//         console.log("Grade D");
+//         break;
+
+//     case 6:
+//         console.log("Fail");
+//         break;
+
+//     default:
+//         console.log("Invalid Marks");
+// }
+// let balance = 10000;
+// let choice = 2;
+// let amount = 2000;
+
+// switch (choice) {
+
+//     case 1:
+//         console.log("Your Balance:", balance);
+//         break;
+
+//     case 2:
+//         balance = balance + amount;
+
+//         console.log("Deposited Amount:", amount);
+//         console.log("Updated Balance:", balance);
+//         break;
+
+//     case 3:
+
+//         if (amount <= balance) {
+//             balance = balance - amount;
+
+//             console.log("Withdraw Successful");
+//             console.log("Remaining Balance:", balance);
+//         } else {
+//             console.log("Insufficient Balance");
+//         }
+
+//         break;
+
+//     case 4:
+//         console.log("Thank You for Using ATM");
+//         break;
+
+//     default:
+//         console.log("Invalid Choice");
+// }
+// let choice = 3;
+// let quantity = 2;
+// let price;
+// let food;
+
+// switch (choice) {
+
+//     case 1:
+//         food = "Pizza";
+//         price = 200;
+//         break;
+
+//     case 2:
+//         food = "Burger";
+//         price = 100;
+//         break;
+
+//     case 3:
+//         food = "Sandwich";
+//         price = 80;
+//         break;
+
+//     case 4:
+//         food = "Pasta";
+//         price = 150;
+//         break;
+
+//     case 5:
+//         food = "Cold Coffee";
+//         price = 90;
+//         break;
+
+//     default:
+//         console.log("Invalid Food Choice");
+// }
+
+// if (price !== undefined) {
+//     let total = price * quantity;
+
+//     console.log("Food:", food);
+//     console.log("Quantity:", quantity);
+//     console.log("Price:", price);
+//     console.log("Total Bill:", total);
+// }
