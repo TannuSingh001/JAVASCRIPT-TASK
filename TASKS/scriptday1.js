@@ -103,80 +103,80 @@
 
 // console.log("Highest Marks:", highest.name, highest.marks);
 // console.log("Lowest Marks:", lowest.name, lowest.marks);
-let students = [
-    { name: "Aman", marks: [80, 75, 90] },
-    { name: "Rahul", marks: [35, 45, 50] },
-    { name: "Tannu", marks: [95, 98, 92] },
-    { name: "Anurag", marks: [60, 70, 65] }
-];
+// let students = [
+//     { name: "Aman", marks: [80, 75, 90] },
+//     { name: "Rahul", marks: [35, 45, 50] },
+//     { name: "Tannu", marks: [95, 98, 92] },
+//     { name: "Anurag", marks: [60, 70, 65] }
+// ];
 
-students.forEach(function(student) {
+// students.forEach(function(student) {
 
-    let total = 0;
+//     let total = 0;
 
-    student.marks.forEach(function(mark) {
-        total += mark;
-    });
+//     student.marks.forEach(function(mark) {
+//         total += mark;
+//     });
 
-    let percentage = (total / 300) * 100;
+//     let percentage = (total / 300) * 100;
 
-    console.log("Student:", student.name);
-    console.log("Total Marks:", total);
-    console.log("Percentage:", percentage.toFixed(2) + "%");
+//     console.log("Student:", student.name);
+//     console.log("Total Marks:", total);
+//     console.log("Percentage:", percentage.toFixed(2) + "%");
 
-    if (percentage >= 90) {
-        console.log("Grade: A+");
-    } else if (percentage >= 80) {
-        console.log("Grade: A");
-    } else if (percentage >= 60) {
-        console.log("Grade: B");
-    } else if (percentage >= 40) {
-        console.log("Grade: C");
-    } else {
-        console.log("Grade: Fail");
-    }
+//     if (percentage >= 90) {
+//         console.log("Grade: A+");
+//     } else if (percentage >= 80) {
+//         console.log("Grade: A");
+//     } else if (percentage >= 60) {
+//         console.log("Grade: B");
+//     } else if (percentage >= 40) {
+//         console.log("Grade: C");
+//     } else {
+//         console.log("Grade: Fail");
+//     }
 
-    console.log("----------------");
+//     console.log("----------------");
 
-});
-let products = [
-    { name: "Laptop", category: "Electronics", price: 50000, stock: 5 },
-    { name: "Shirt", category: "Clothing", price: 1500, stock: 10 },
-    { name: "Shoes", category: "Footwear", price: 2500, stock: 0 },
-    { name: "Mobile", category: "Electronics", price: 20000, stock: 8 },
-    { name: "Watch", category: "Accessories", price: 3000, stock: 4 }
-];
+// });
+// let products = [
+//     { name: "Laptop", category: "Electronics", price: 50000, stock: 5 },
+//     { name: "Shirt", category: "Clothing", price: 1500, stock: 10 },
+//     { name: "Shoes", category: "Footwear", price: 2500, stock: 0 },
+//     { name: "Mobile", category: "Electronics", price: 20000, stock: 8 },
+//     { name: "Watch", category: "Accessories", price: 3000, stock: 4 }
+// ];
 
-let totalValue = 0;
+// let totalValue = 0;
 
-products.forEach(function(product) {
+// products.forEach(function(product) {
 
-    console.log("Product:", product.name);
-    console.log("Category:", product.category);
-    console.log("Price:", product.price);
-    console.log("Stock:", product.stock);
+//     console.log("Product:", product.name);
+//     console.log("Category:", product.category);
+//     console.log("Price:", product.price);
+//     console.log("Stock:", product.stock);
 
-    if (product.stock > 0) {
+//     if (product.stock > 0) {
 
-        let value = product.price * product.stock;
+//         let value = product.price * product.stock;
 
-        totalValue += value;
+//         totalValue += value;
 
-        if (product.price > 10000) {
-            console.log("Discount: 10%");
-            console.log("Discounted Price:", product.price * 0.90);
-        } else {
-            console.log("No Discount");
-        }
+//         if (product.price > 10000) {
+//             console.log("Discount: 10%");
+//             console.log("Discounted Price:", product.price * 0.90);
+//         } else {
+//             console.log("No Discount");
+//         }
 
-    } else {
+//     } else {
 
-        console.log("Product Out of Stock");
+//         console.log("Product Out of Stock");
 
-    }
+//     }
 
-    console.log("----------------");
+//     console.log("----------------");
 
-});
+// });
 
-console.log("Total Stock Value:", totalValue);
+// console.log("Total Stock Value:", totalValue);
